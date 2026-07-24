@@ -1,0 +1,5 @@
+streamlit>=1.40
+pandas>=2.2
+plotly>=5.24
+sqlglot>=25.0
+huggingface_hub[inference]>=0.30
